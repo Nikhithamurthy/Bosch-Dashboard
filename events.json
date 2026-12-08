@@ -1,0 +1,400 @@
+[
+  {
+    "event_id": "1",
+    "agent": "hdfs",
+    "timestamp": "2026-12-08T08:15:12",
+    "severity": "low",
+    "anomaly_type": "block_checksum_warning",
+    "confidence": 0.34,
+    "entity": "node-R03",
+    "evidence": [
+      "WARN dfs.DataNode: Minor checksum retry on blk_1048291032 from 10.12.3.14",
+      "INFO dfs.DataNode: Checksum verified on second read pass"
+    ]
+  },
+  {
+    "event_id": "2",
+    "agent": "openstack",
+    "timestamp": "2026-12-08T08:39:40",
+    "severity": "low",
+    "anomaly_type": "metadata_cache_miss",
+    "confidence": 0.28,
+    "entity": "node-R19",
+    "evidence": [
+      "WARNING nova.api.metadata: Cache miss for instance-0004a21c, fell back to DB"
+    ]
+  },
+  {
+    "event_id": "3",
+    "agent": "bgl",
+    "timestamp": "2026-12-08T09:01:05",
+    "severity": "low",
+    "anomaly_type": "fan_rpm_drift",
+    "confidence": 0.31,
+    "entity": "node-R05",
+    "evidence": [
+      "BGL-ENV: Chassis fan-2 RPM 3820 briefly below nominal 4000 threshold"
+    ]
+  },
+  {
+    "event_id": "4",
+    "agent": "bgl",
+    "timestamp": "2026-12-08T09:10:10",
+    "severity": "high",
+    "anomaly_type": "memory_ecc_error",
+    "confidence": 0.87,
+    "entity": "node-R12",
+    "evidence": [
+      "RAS KERNEL FATAL: Uncorrectable ECC memory error on DIMM_B2 slot 3 (node-R12)",
+      "BGL-HW: Machine check exception raised on core 14, rank 1"
+    ]
+  },
+  {
+    "event_id": "5",
+    "agent": "bgl",
+    "timestamp": "2026-12-08T09:11:22",
+    "severity": "critical",
+    "anomaly_type": "hardware_failure",
+    "confidence": 0.97,
+    "entity": "node-R12",
+    "evidence": [
+      "RAS KERNEL FATAL: PCIe bus error & NVMe controller reset on node-R12",
+      "BGL-MMCS: Node card R12-M0-N04 entered degraded hardware state"
+    ]
+  },
+  {
+    "event_id": "6",
+    "agent": "hdfs",
+    "timestamp": "2026-12-08T09:12:05",
+    "severity": "high",
+    "anomaly_type": "disk_io_error",
+    "confidence": 0.85,
+    "entity": "node-R12",
+    "evidence": [
+      "ERROR dfs.DataNode: IOException in BlockReceiver for blk_883920144 on /data/dn2",
+      "WARN dfs.DataNode: Volume /data/dn2 on node-R12 marked failed after 3 I/O errors"
+    ]
+  },
+  {
+    "event_id": "7",
+    "agent": "hdfs",
+    "timestamp": "2026-12-08T09:12:48",
+    "severity": "critical",
+    "anomaly_type": "datanode_unreachable",
+    "confidence": 0.91,
+    "entity": "node-R12",
+    "evidence": [
+      "WARN dfs.FSNamesystem: Heartbeat lost for DataNode node-R12:9866 (last seen 42s ago)",
+      "ERROR dfs.BlockManager: 142 under-replicated blocks queued for emergency replication"
+    ]
+  },
+  {
+    "event_id": "8",
+    "agent": "openstack",
+    "timestamp": "2026-12-08T09:13:30",
+    "severity": "high",
+    "anomaly_type": "vm_migration_failure",
+    "confidence": 0.87,
+    "entity": "node-R12",
+    "evidence": [
+      "ERROR nova.compute.manager: Live migration failed for instance-0009f31a on node-R12",
+      "ERROR oslo.messaging: Timed out waiting for nova-compute reply from node-R12"
+    ]
+  },
+  {
+    "event_id": "9",
+    "agent": "openstack",
+    "timestamp": "2026-12-08T09:14:45",
+    "severity": "critical",
+    "anomaly_type": "compute_host_down",
+    "confidence": 0.91,
+    "entity": "node-R12",
+    "evidence": [
+      "CRITICAL nova.scheduler: Host node-R12 marked down; 6 tenant VMs in ERROR state",
+      "ERROR neutron.agent: L2 OVS agent heartbeat timeout on host node-R12"
+    ]
+  },
+  {
+    "event_id": "10",
+    "agent": "hdfs",
+    "timestamp": "2026-12-08T09:15:20",
+    "severity": "medium",
+    "anomaly_type": "replication_backlog",
+    "confidence": 0.74,
+    "entity": "node-R14",
+    "evidence": [
+      "WARN dfs.BlockManager: Replication queue spike on rack-12 peer node-R14"
+    ]
+  },
+  {
+    "event_id": "11",
+    "agent": "bgl",
+    "timestamp": "2026-12-08T09:43:15",
+    "severity": "low",
+    "anomaly_type": "clock_skew_notice",
+    "confidence": 0.25,
+    "entity": "node-R21",
+    "evidence": [
+      "BGL-NTP: Minor clock offset +14ms corrected on node-R21"
+    ]
+  },
+  {
+    "event_id": "12",
+    "agent": "hdfs",
+    "timestamp": "2026-12-08T10:07:33",
+    "severity": "low",
+    "anomaly_type": "slow_client_ack",
+    "confidence": 0.38,
+    "entity": "node-R08",
+    "evidence": [
+      "INFO dfs.DataNode: Slow BlockReceiver write packet 410ms from client 10.12.8.44"
+    ]
+  },
+  {
+    "event_id": "13",
+    "agent": "openstack",
+    "timestamp": "2026-12-08T10:30:08",
+    "severity": "medium",
+    "anomaly_type": "network_flap",
+    "confidence": 0.78,
+    "entity": "node-R07",
+    "evidence": [
+      "WARNING neutron.plugins.ml2: Port tap8c31a2f0 link down/up flap on node-R07",
+      "WARN kernel: igb 0000:04:00.0 eth0: NIC Link is Down on node-R07"
+    ]
+  },
+  {
+    "event_id": "14",
+    "agent": "openstack",
+    "timestamp": "2026-12-08T10:31:19",
+    "severity": "high",
+    "anomaly_type": "rpc_timeout",
+    "confidence": 0.82,
+    "entity": "node-R07",
+    "evidence": [
+      "ERROR neutron.agent.rpc: RabbitMQ heartbeat missed from node-R07 (3200ms)",
+      "ERROR nova.virt.libvirt: Metadata socket timeout on compute host node-R07"
+    ]
+  },
+  {
+    "event_id": "15",
+    "agent": "hdfs",
+    "timestamp": "2026-12-08T10:32:42",
+    "severity": "high",
+    "anomaly_type": "rpc_timeout",
+    "confidence": 0.8,
+    "entity": "node-R07",
+    "evidence": [
+      "WARN ipc.Client: Failed to connect to server node-R07/10.12.7.12:9866: SocketTimeoutException",
+      "ERROR dfs.DFSClient: Slow waitForAckedSeqno took 6214ms in pipeline via node-R07"
+    ]
+  },
+  {
+    "event_id": "16",
+    "agent": "bgl",
+    "timestamp": "2026-12-08T10:33:55",
+    "severity": "high",
+    "anomaly_type": "link_packet_drop",
+    "confidence": 0.89,
+    "entity": "node-R07",
+    "evidence": [
+      "RAS LINKCARD ERROR: Torus link CRC error burst on node-R07 (1,482 dropped frames)",
+      "BGL-MPI: Collective Allreduce stalled >5s waiting on rank 19 (node-R07)"
+    ]
+  },
+  {
+    "event_id": "17",
+    "agent": "bgl",
+    "timestamp": "2026-12-08T10:35:12",
+    "severity": "medium",
+    "anomaly_type": "job_checkpoint_delay",
+    "confidence": 0.7,
+    "entity": "node-R07",
+    "evidence": [
+      "WARN bgl.scheduler: Job #4419 checkpoint flush delayed due to interconnect retries on node-R07"
+    ]
+  },
+  {
+    "event_id": "18",
+    "agent": "hdfs",
+    "timestamp": "2026-12-08T10:36:05",
+    "severity": "medium",
+    "anomaly_type": "pipeline_recovery",
+    "confidence": 0.74,
+    "entity": "node-R07",
+    "evidence": [
+      "INFO dfs.DFSClient: Pipeline recovery succeeded after excluding node-R07"
+    ]
+  },
+  {
+    "event_id": "19",
+    "agent": "openstack",
+    "timestamp": "2026-12-08T11:03:50",
+    "severity": "low",
+    "anomaly_type": "token_validation_retry",
+    "confidence": 0.29,
+    "entity": "node-R15",
+    "evidence": [
+      "WARNING keystonemiddleware.auth_token: Transient 503 retrying token verify on node-R15"
+    ]
+  },
+  {
+    "event_id": "20",
+    "agent": "hdfs",
+    "timestamp": "2026-12-08T11:27:18",
+    "severity": "medium",
+    "anomaly_type": "gc_pause_warning",
+    "confidence": 0.54,
+    "entity": "node-R02",
+    "evidence": [
+      "WARN jvm.JvmPauseMonitor: Detected pause in JVM or host machine (~1.8s) on node-R02"
+    ]
+  },
+  {
+    "event_id": "21",
+    "agent": "bgl",
+    "timestamp": "2026-12-08T11:45:04",
+    "severity": "high",
+    "anomaly_type": "thermal_throttling",
+    "confidence": 0.84,
+    "entity": "node-R12",
+    "evidence": [
+      "BGL-THERMAL WARNING: CPU package 0 temp 91C on node-R12; clock throttled to 1.2GHz",
+      "RAS KERNEL WARNING: Power supply unit PSU-2 voltage sag detected in rack R12"
+    ]
+  },
+  {
+    "event_id": "22",
+    "agent": "bgl",
+    "timestamp": "2026-12-08T11:46:25",
+    "severity": "critical",
+    "anomaly_type": "hardware_failure",
+    "confidence": 0.94,
+    "entity": "node-R12",
+    "evidence": [
+      "RAS KERNEL FATAL: Thermal trip threshold exceeded on node-R12 backplane sensor"
+    ]
+  },
+  {
+    "event_id": "23",
+    "agent": "openstack",
+    "timestamp": "2026-12-08T11:47:40",
+    "severity": "high",
+    "anomaly_type": "volume_io_stall",
+    "confidence": 0.85,
+    "entity": "node-R12",
+    "evidence": [
+      "ERROR cinder.volume.drivers: iSCSI target latency >12s for volume vol-7721a on node-R12",
+      "ERROR nova.compute: Instance-0009f440 root filesystem mounted read-only on node-R12"
+    ]
+  },
+  {
+    "event_id": "24",
+    "agent": "hdfs",
+    "timestamp": "2026-12-08T11:48:52",
+    "severity": "high",
+    "anomaly_type": "corrupt_block_detected",
+    "confidence": 0.86,
+    "entity": "node-R12",
+    "evidence": [
+      "ERROR dfs.NameNode: Corrupt replica reported for blk_991042811 on node-R12",
+      "WARN dfs.LeaseManager: Lease recovery triggered for /user/etl/part-0018.parquet"
+    ]
+  },
+  {
+    "event_id": "25",
+    "agent": "openstack",
+    "timestamp": "2026-12-08T11:50:10",
+    "severity": "medium",
+    "anomaly_type": "scheduler_eviction",
+    "confidence": 0.74,
+    "entity": "node-R12",
+    "evidence": [
+      "WARNING nova.scheduler: Evacuating remaining instances from degraded host node-R12"
+    ]
+  },
+  {
+    "event_id": "26",
+    "agent": "hdfs",
+    "timestamp": "2026-12-08T11:51:02",
+    "severity": "medium",
+    "anomaly_type": "block_re_replication",
+    "confidence": 0.68,
+    "entity": "node-R11",
+    "evidence": [
+      "INFO dfs.BlockManager: Scheduled 38 replacement replicas to peer node-R11"
+    ]
+  },
+  {
+    "event_id": "27",
+    "agent": "bgl",
+    "timestamp": "2026-12-08T12:20:14",
+    "severity": "low",
+    "anomaly_type": "ecc_corrected_single_bit",
+    "confidence": 0.33,
+    "entity": "node-R04",
+    "evidence": [
+      "BGL-ECC: Single-bit corrected ECC event on node-R04 (within normal threshold)"
+    ]
+  },
+  {
+    "event_id": "28",
+    "agent": "openstack",
+    "timestamp": "2026-12-08T12:47:29",
+    "severity": "low",
+    "anomaly_type": "dhcp_lease_renewal_lag",
+    "confidence": 0.27,
+    "entity": "node-R18",
+    "evidence": [
+      "WARNING neutron.dhcp: dnsmasq reload took 1.4s on network net-prod-02 (node-R18)"
+    ]
+  },
+  {
+    "event_id": "29",
+    "agent": "hdfs",
+    "timestamp": "2026-12-08T13:13:41",
+    "severity": "low",
+    "anomaly_type": "balancer_bandwidth_cap",
+    "confidence": 0.22,
+    "entity": "node-R09",
+    "evidence": [
+      "INFO dfs.Balancer: Bandwidth throttle engaged on node-R09 during off-peak rebalance"
+    ]
+  },
+  {
+    "event_id": "30",
+    "agent": "bgl",
+    "timestamp": "2026-12-08T13:39:17",
+    "severity": "low",
+    "anomaly_type": "sensor_poll_jitter",
+    "confidence": 0.24,
+    "entity": "node-R16",
+    "evidence": [
+      "BGL-IPMI: Delayed sensor poll response (620ms) from BMC on node-R16"
+    ]
+  },
+  {
+    "event_id": "31",
+    "agent": "openstack",
+    "timestamp": "2026-12-08T14:05:55",
+    "severity": "low",
+    "anomaly_type": "api_rate_limit_notice",
+    "confidence": 0.3,
+    "entity": "node-R20",
+    "evidence": [
+      "INFO nova.api: Soft rate-limit triggered for telemetry poller on node-R20"
+    ]
+  },
+  {
+    "event_id": "32",
+    "agent": "hdfs",
+    "timestamp": "2026-12-08T14:33:08",
+    "severity": "low",
+    "anomaly_type": "editlog_sync_lag",
+    "confidence": 0.36,
+    "entity": "node-R01",
+    "evidence": [
+      "WARN dfs.FSEditLog: Sync to journal node-R01 took 310ms"
+    ]
+  }
+]
